@@ -1,0 +1,5 @@
+{
+  "name": "Generador de Informes de Turno",
+  "description": "Una aplicación para pegar un texto de planificación de turnos, analizarlo en tablas, agregar confirmaciones de trabajo y copiar el resultado formateado.",
+  "requestFramePermissions": []
+}
